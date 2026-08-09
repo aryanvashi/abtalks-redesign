@@ -1,0 +1,20 @@
+{
+  "user": {
+    "name": "Aryan",
+    "currentStreak": 12,
+    "completedDays": 11,
+    "totalDays": 60,
+    "track": "Full-Stack Web Development",
+    "rank": 14
+  },
+  "todayTask": {
+    "day": 12,
+    "title": "Build a Custom Hook for LocalStorage",
+    "description": "Create a reusable React hook `useLocalStorage` that syncs component state directly with browser localStorage.",
+    "deliverables": [
+      "Create src/hooks/useLocalStorage.ts",
+      "Support initial values and updates",
+      "Demonstrate state persistence across page refreshes"
+    ]
+  }
+}
